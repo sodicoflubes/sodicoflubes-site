@@ -1,4 +1,4 @@
-// ------------------- MÉGA-MENU -------------------
+/// ------------------- MÉGA-MENU -------------------
 // Sélection des liens principaux
 const compagnieLink = document.querySelector('.dropdown-toggle');
 const lubrifiantsLink = document.querySelector('.dropdown-toggle-lubrifiants');
@@ -87,3 +87,4 @@ submenuLinks.forEach(link => {
         }
     });
 });
+
